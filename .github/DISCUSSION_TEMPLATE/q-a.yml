@@ -1,0 +1,52 @@
+# Documentation: https://docs.github.com/en/discussions/managing-discussions-for-your-community/syntax-for-discussion-category-forms
+#
+# The filename must match the category slug — this one binds to the default "Q&A"
+# category (slug: q-a). Renaming the category orphans the form silently.
+#
+# Discussion forms take only `body`, `labels`, and `title`: no `name`, `description`,
+# `assignees`, or `projects`. The category itself supplies the name and description.
+
+title: "[Question] "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        📖 Check the repository `README.md` first. A question the README should have answered is a
+        documentation bug — say so and it gets fixed there rather than only answered here.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 🧩 Which area
+      description: Roughly where this sits. Pick the closest; "not sure" is a real answer.
+      options:
+        - Python
+        - Terraform
+        - Shell / zsh / dotfiles
+        - GitHub Actions / CI
+        - Documentation
+        - Tooling (mise, uv, pre-commit)
+        - Other, or not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: ❓ What are you trying to do
+      description: >
+        The goal, not only the step you are stuck on. Knowing where you are headed often changes
+        the answer — sometimes to "you do not need that at all".
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: 🔍 What you tried
+      description: >
+        Commands and their output, pasted rather than paraphrased. What you already ruled out is
+        as useful as what you tried.
+    validations:
+      required: false

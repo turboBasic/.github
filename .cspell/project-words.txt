@@ -5,3 +5,7 @@ MOIA
 
 # Inkscape SVG
 inkscape
+
+# Community health files
+deserialisation
+relitigate
