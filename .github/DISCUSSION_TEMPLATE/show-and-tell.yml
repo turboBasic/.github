@@ -1,0 +1,31 @@
+# Documentation: https://docs.github.com/en/discussions/managing-discussions-for-your-community/syntax-for-discussion-category-forms
+#
+# Binds to the default "Show and tell" category (slug: show-and-tell). See the note in
+# q-a.yml about the filename-to-slug coupling and the restricted set of top-level keys.
+
+title: "[Show and tell] "
+body:
+  - type: markdown
+    attributes:
+      value: >
+        🎪 Built something with one of these repos, or forked one and took it somewhere better?
+        This is the place. A fork that disagrees with my conventions is still interesting —
+        arguably more so.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 🚀 What you built
+      description: A link is enough. What it does, and where it fits.
+    validations:
+      required: true
+
+  - type: textarea
+    id: changed
+    attributes:
+      label: 🔧 What you had to change or work around
+      description: >
+        The most useful part of the post, if there was any. Friction you hit, a default that was
+        wrong for you, a convention you dropped — that is how these repos get less wrong.
+    validations:
+      required: false
