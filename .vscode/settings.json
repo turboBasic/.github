@@ -1,5 +1,14 @@
 {
   "[svg]": {
     "editor.formatOnSave": false
-  }
+  },
+  "files.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true,
+    "**/.git disable exclusion of .git": true
+  },
+  "hide-files.files": []
 }
