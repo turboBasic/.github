@@ -1,7 +1,10 @@
 # IT/Technology Terminology
 
 # Add words here, one per line
+Lilita
 MOIA
+Roosty
+streetwear
 
 # Inkscape SVG
 inkscape
